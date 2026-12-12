@@ -22,14 +22,17 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 <p align="center"><a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53"><img src="assets/cert1.svg" alt="Claude Code in Action, Claude Academy" width="49%"/></a> <a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7"><img src="assets/cert2.svg" alt="Introduction to Model Context Protocol, Claude Academy" width="49%"/></a></p>
 
-| Machine learning and Python | Provider |
-|---|---|
-| [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/Q2DPTKGNGZJT) | Coursera |
-| [Mathematics for Machine Learning](https://www.coursera.org/account/accomplishments/specialization/2UNGSM5D733D) | Coursera |
-| [Deep Learning with PyTorch](https://jovian.ai/certificate/MFQTINJWG4) | Jovian |
-| [TensorFlow 2 and Keras Bootcamp](https://www.udemy.com/certificate/UC-fda4e7be-c5ca-440c-8619-081399e284d9/) | Udemy |
-| Machine Learning Training | Internshala |
-| Python Programming | HackerRank |
+| Machine learning and programming | Provider | Issued |
+|---|---|---|
+| [Complete TensorFlow 2 and Keras Deep Learning Bootcamp](https://www.udemy.com/certificate/UC-fda4e7be-c5ca-440c-8619-081399e284d9/) | Udemy | Jun 2023 |
+| [Python (Basic) Certificate](https://www.hackerrank.com/certificates/591aac57b9a8) | HackerRank | Feb 2022 |
+| [Problem Solving (Basic) Certificate](https://www.hackerrank.com/certificates/16053419029b) | HackerRank | Feb 2022 |
+| [Deep Learning with PyTorch: Zero to GANs](https://jovian.ai/certificate/MFQTINJWG4) | Jovian | Mar 2021 |
+| [Machine Learning Training](https://trainings.internshala.com/verify_certificate) | Internshala | Jul 2020 |
+| [Mathematics for Machine Learning](https://www.coursera.org/account/accomplishments/specialization/2UNGSM5D733D) | Coursera | Dec 2019 |
+| [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/Q2DPTKGNGZJT) | Coursera | Jul 2019 |
+
+<sub>Internshala credential ID: 7BB228A0-3A80-2BE8-B3C2-AFF839F2F5EA (enter it on the verification page).</sub>
 
 ## Experience
 
