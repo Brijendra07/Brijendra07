@@ -16,7 +16,14 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 <p align="center"><a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53"><img src="assets/cert1.svg" alt="Claude Code in Action, Claude Academy" width="49%"/></a> <a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7"><img src="assets/cert2.svg" alt="Introduction to Model Context Protocol, Claude Academy" width="49%"/></a></p>
 
-<a href="https://in.linkedin.com/in/brijendra07"><img src="assets/ml.svg" alt="Machine learning and Python certifications" width="100%"/></a>
+| Machine learning and Python | Provider |
+|---|---|
+| Machine Learning Specialization | Coursera |
+| Mathematics for Machine Learning | Coursera |
+| Deep Learning with PyTorch | Jovian |
+| TensorFlow 2 and Keras Bootcamp | Udemy |
+| Machine Learning Training | Internshala |
+| Python Programming | HackerRank |
 
 ## Experience
 
