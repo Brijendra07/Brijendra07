@@ -6,11 +6,17 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 ## Stack
 
-<a href="https://github.com/Brijendra07?tab=repositories"><img src="assets/skills.svg" alt="Skills" width="100%"/></a>
+<a href="#stack"><img src="assets/skills.svg" alt="Skills" width="100%"/></a>
 
 ## Selected work
 
-<a href="https://github.com/Brijendra07?tab=repositories"><img src="assets/work.svg" alt="Selected projects" width="100%"/></a>
+<a href="#selected-work"><img src="assets/work1.svg" alt="Vectorworks AI Plugin and Workflow System" width="100%"/></a>
+
+<a href="https://github.com/Brijendra07/ai-codebase-assistant"><img src="assets/work2.svg" alt="AI Codebase Assistant" width="100%"/></a>
+
+<a href="https://github.com/Brijendra07/secure-python-api-integration"><img src="assets/work3.svg" alt="Secure Python API Integration" width="100%"/></a>
+
+<a href="#selected-work"><img src="assets/work4.svg" alt="Car Damage Detection" width="100%"/></a>
 
 ## Certifications
 
@@ -18,10 +24,10 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 | Machine learning and Python | Provider |
 |---|---|
-| Machine Learning Specialization | Coursera |
-| Mathematics for Machine Learning | Coursera |
-| Deep Learning with PyTorch | Jovian |
-| TensorFlow 2 and Keras Bootcamp | Udemy |
+| [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/Q2DPTKGNGZJT) | Coursera |
+| [Mathematics for Machine Learning](https://www.coursera.org/account/accomplishments/specialization/2UNGSM5D733D) | Coursera |
+| [Deep Learning with PyTorch](https://jovian.ai/certificate/MFQTINJWG4) | Jovian |
+| [TensorFlow 2 and Keras Bootcamp](https://www.udemy.com/certificate/UC-fda4e7be-c5ca-440c-8619-081399e284d9/) | Udemy |
 | Machine Learning Training | Internshala |
 | Python Programming | HackerRank |
 
