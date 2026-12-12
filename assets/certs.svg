@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.45}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d97757"/><stop offset="1" stop-color="#bc8cff"/></linearGradient></defs>
+<g><rect x="10" y="10" width="480" height="110" rx="14" fill="#161b22" stroke="url(#g)" stroke-width="2"/>
+<circle cx="65" cy="65" r="30" fill="none" stroke="url(#g)" stroke-width="3"/><path class="p" d="M52 66l9 9 17-19" fill="none" stroke="#3fb950" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="115" y="52" font-size="13" fill="#8b949e">CLAUDE ACADEMY · BADGE</text><text x="115" y="80" font-size="22" font-weight="700" fill="#e6edf3">Claude Code in Action</text><text x="115" y="102" font-size="13" fill="#58a6ff">Verified by Anthropic</text></g>
+<g><rect x="510" y="10" width="480" height="110" rx="14" fill="#161b22" stroke="url(#g)" stroke-width="2"/>
+<circle cx="565" cy="65" r="30" fill="none" stroke="url(#g)" stroke-width="3"/><path class="p" d="M552 66l9 9 17-19" fill="none" stroke="#3fb950" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="615" y="52" font-size="13" fill="#8b949e">CLAUDE ACADEMY · BADGE</text><text x="615" y="80" font-size="22" font-weight="700" fill="#e6edf3">Intro to Model Context Protocol</text><text x="615" y="102" font-size="13" fill="#58a6ff">Verified by Anthropic</text></g></svg>

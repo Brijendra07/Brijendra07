@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="0.5" stop-color="#161b3d"/><stop offset="1" stop-color="#1b0f3a"/>
+      <animate attributeName="x2" values="1;0.6;1" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#bc8cff"/><stop offset="1" stop-color="#ff7b72"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#bg)"/>
+  <g stroke="#58a6ff" stroke-opacity="0.12"><path d="M0 65H1000M0 130H1000M0 195H1000M250 0V260M500 0V260M750 0V260"/></g>
+  <g fill="#58a6ff" filter="url(#glow)">
+    <circle cx="80" cy="50" r="3"><animate attributeName="cy" values="50;210;50" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.2;1" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="200" r="2.5" fill="#bc8cff"><animate attributeName="cy" values="200;40;200" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="60" r="3" fill="#ff7b72"><animate attributeName="cy" values="60;220;60" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="190" r="3"><animate attributeName="cy" values="190;50;190" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="120" r="2" fill="#3fb950"><animate attributeName="cx" values="760;860;760" dur="6s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <text x="500" y="105" font-size="58" font-weight="800" fill="url(#txt)" filter="url(#glow)">Brijendra Gurjar</text>
+    <text x="500" y="150" font-size="22" fill="#c9d1d9">Senior Software Developer · Backend · GenAI · Computer Vision</text>
+    <text x="500" y="190" font-size="16" fill="#8b949e" font-family="monospace"><tspan>&gt; building AI products from Ajmer, India</tspan><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></text>
+  </g>
+  <rect x="0" y="252" width="1000" height="8" fill="url(#txt)"><animate attributeName="width" values="0;1000;0" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
