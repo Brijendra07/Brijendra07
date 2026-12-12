@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Brijendra Gurjar, Senior Software Developer" width="100%"/>
+<a href="https://in.linkedin.com/in/brijendra07"><img src="assets/header.svg" alt="Brijendra Gurjar, Senior Software Developer" width="100%"/></a>
 
 <p align="center"><a href="mailto:gbrij07@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://in.linkedin.com/in/brijendra07">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Brijendra07?tab=repositories">Repositories</a></p>
 
@@ -6,17 +6,17 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 ## Stack
 
-<img src="assets/skills.svg" alt="Skills" width="100%"/>
+<a href="https://github.com/Brijendra07?tab=repositories"><img src="assets/skills.svg" alt="Skills" width="100%"/></a>
 
 ## Selected work
 
-<img src="assets/work.svg" alt="Selected projects" width="100%"/>
+<a href="https://github.com/Brijendra07?tab=repositories"><img src="assets/work.svg" alt="Selected projects" width="100%"/></a>
 
 ## Certifications
 
-<img src="assets/certs.svg" alt="Claude Academy badges and machine learning certifications" width="100%"/>
+<p align="center"><a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53"><img src="assets/cert1.svg" alt="Claude Code in Action, Claude Academy" width="49%"/></a> <a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7"><img src="assets/cert2.svg" alt="Introduction to Model Context Protocol, Claude Academy" width="49%"/></a></p>
 
-<p align="center"><sub>Verify: <a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53">Claude Code in Action</a> &nbsp;·&nbsp; <a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7">Introduction to Model Context Protocol</a></sub></p>
+<a href="https://in.linkedin.com/in/brijendra07"><img src="assets/ml.svg" alt="Machine learning and Python certifications" width="100%"/></a>
 
 ## Experience
 
