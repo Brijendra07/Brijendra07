@@ -1,116 +1,56 @@
-# Brijendra Gurjar
-*Last Updated: April 2026*
+<div align="center">
 
-📞 **+91 7878867407** | 📧 **gbrij07@gmail.com**
+<img src="assets/header.svg" alt="Brijendra Gurjar - Senior Software Developer" width="100%"/>
 
----
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Shipping+production+backend+%26+AI+systems;RAG+%C2%B7+Stable+Diffusion+%C2%B7+ComfyUI+%C2%B7+C%2B%2B+plugins;Claude+Code+%26+MCP+certified;Building+my+own+products+at+Artiko+Studio)](https://github.com/Brijendra07)
 
-## Professional Summary
+![Profile views](https://komarev.com/ghpvc/?username=Brijendra07&label=Profile%20views&color=blueviolet&style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-brijendra07-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/brijendra07)
+[![Email](https://img.shields.io/badge/Email-gbrij07@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gbrij07@gmail.com)
 
-Software Engineer with experience in **Python, C++, backend development, machine learning, and Generative AI applications**. Skilled in building practical AI-powered systems, developer tools, and product features across backend, plugin, and applied ML domains. Interested in **GenAI, RAG systems, backend engineering, and AI product development**.
+</div>
 
----
+## 👋 About me
 
-## Professional Experience
+Senior Software Developer with **4+ years** shipping production backend and AI products for clients, keeping **9+/10 client feedback** and promoted to Senior at Ncircle Tech. I work across **Python, C++, FastAPI, PostgreSQL, RAG and generative-AI pipelines**, and I'm now building my own apps and tools under **Artiko Studio**.
 
-### NCIRCLE TECH PVT. LTD.
-**Software Engineer**  
-**Mar 2022 – Present**  
-Pune, Maharashtra  
+<img src="assets/skills.svg" alt="Skills" width="100%"/>
 
-#### Aro Homes | Backend Development
-- Designed database schemas using **Python** and **PostgreSQL**
-- Contributed to backend logic and prediction-oriented workflows
-- Developed an ensemble machine learning model for required predictions
+## 🏅 Certifications
 
-#### Vectorworks | C++ Development
-- Built a **Vectorworks plugin** in **C++** to fetch and work with **USD files**
-- Enabled users to create 3D models in Vectorworks and store them in USD format
+<img src="assets/certs.svg" alt="Claude Academy badges" width="100%"/>
 
-#### ArchVision | Python Development
-- Implemented model filtering in **NVIDIA Omniverse** using **Python**
-- Added keyword-, category-, and tag-based filtering for improved model discovery
+<p align="center">
+<a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53"><img src="https://img.shields.io/badge/Verify-Claude%20Code%20in%20Action-d97757?style=for-the-badge"/></a>
+<a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7"><img src="https://img.shields.io/badge/Verify-Intro%20to%20MCP-d97757?style=for-the-badge"/></a>
+</p>
 
-#### Vectorworks Stable Diffusion | Scope Documentation
-- Conducted technical research and prepared detailed project documentation
-- Became a key contributor by supporting planning and technical alignment
+Also: Machine Learning Specialization · Mathematics for Machine Learning · TensorFlow 2 & Keras · Deep Learning with PyTorch
 
-#### Vectorworks Stable Diffusion | Full Stack Development
-- Built a web dialog plugin for **AI image generation** inside Vectorworks
-- Integrated **Stable Diffusion** and **ControlNet**
-- Implemented backend API integration and supporting product features
+## 🚀 What I've built
 
-### CELEBAL TECHNOLOGIES
-**Machine Learning Intern**  
-**Aug 2020 – Sep 2020**  
-Jaipur, Rajasthan  
+| Project | What it does | Stack |
+|---|---|---|
+| 🧱 **Vectorworks AI Plugin & Workflow System** (2024-25) | Custom ComfyUI workflows inside a Vectorworks WebUI plugin, SAM on the UI, Trellis 2 image-to-3D, and a C++ plugin exporting 3D scenes to USD | C++ · ComfyUI · SAM · Stable Diffusion · ControlNet |
+| 🤖 **AI Codebase Assistant** (2026) | Repo-understanding assistant: ingestion, Python-aware chunking, FAISS retrieval, cited answers with Gemini, hit@k evaluation | Python · FAISS · LangChain · LlamaIndex · Vertex AI |
+| 🔐 **Secure Python API Integration** (2026) | Token auth, OAuth client credentials, refresh handling, retries and logging, with a FastAPI layer and React dashboard | FastAPI · React · OAuth |
+| 🚗 **Car damage detection** | Detectron2 pipeline from labeling to validation, 80%+ accuracy | PyTorch · Detectron2 |
 
-#### Reliance General Insurance | Machine Learning
-- Created labeled datasets using **LabelMe**
-- Trained a **Detectron2** model for car damage-part prediction
-- Achieved over **80% accuracy**
+## 💼 Experience
 
----
+- **Senior Software Developer, Ncircle Tech** (Mar 2022 - now): backend, GenAI and C++ plugin work, owning design, implementation and delivery.
+- **Machine Learning Intern, Celebal Technologies** (Aug-Sep 2020).
+- **B.Tech Computer Science**, Rajasthan Technical University, Kota (2016-2020).
 
-## Selected Project
+## 📊 GitHub stats
 
-### AI Codebase Assistant
-Backend-first **Generative AI project** for repository understanding and developer productivity.
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Brijendra07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brijendra07&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-Key contributions:
-- Built repository ingestion, parsing, and Python-aware code chunking
-- Implemented embeddings and **FAISS**-based semantic retrieval
-- Added grounded Q&A with citations using **Vertex AI / Gemini**
-- Integrated **LangChain** for prompt templating and output parsing
-- Added **LlamaIndex** as an alternate RAG path for comparison
-- Developed agent workflows such as explain-flow, compare-files, trace-symbol, and cleanup-candidates
-- Added evaluation with **hit@k**, latency tracking, eval history, and feedback capture
-- Built a **Gradio UI** for workflow testing and demo usage
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Brijendra07&theme=tokyonight&hide_border=true" height="150"/>
+</p>
 
----
-
-## Technical Skills
-
-**Programming:** Python, C/C++, SQL  
-**Backend:** FastAPI, PostgreSQL, MySQL  
-**AI / ML / GenAI:** PyTorch, TensorFlow, RAG, LangChain, LlamaIndex, FAISS, Vertex AI / Gemini, Stable Diffusion, ControlNet, Detectron2  
-**Data & Analysis:** NumPy, Pandas  
-**Tools & Platforms:** Git, Docker, AWS, OpenCV, NVIDIA Omniverse  
-
----
-
-## Certifications
-
-- **Jovian:** Deep Learning with PyTorch
-- **Internshala:** Machine Learning Training
-- **Coursera:** Machine Learning
-- **Coursera:** Mathematics for Machine Learning
-- **HackerRank:** Python Programming
-- **Udemy:** TensorFlow 2 and Keras
-
----
-
-## Achievements
-
-- Received the **Spot Award (2023)** for dedication and hard work
-- Recognized as a dependable contributor across backend, ML, and AI-focused projects
-- Maintained strong project quality and client satisfaction across multiple assignments
-
----
-
-## Education
-
-**B.Tech. in Computer Science**  
-Rajasthan Technical University, Kota  
-Ajmer, Rajasthan  
-**Years Attended:** 2016 - 2020  
-
----
-
-## Career Interests
-
-- Generative AI Engineering
-- Backend Engineering
-- RAG and LLM Application Development
-- AI Product Development
-- Developer Tools and Productivity Systems
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
