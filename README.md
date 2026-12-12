@@ -2,7 +2,7 @@
 
 <p align="center"><a href="mailto:gbrij07@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://in.linkedin.com/in/brijendra07">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/Brijendra07?tab=repositories">Repositories</a></p>
 
-Senior software developer working where backend engineering meets applied AI. Four-plus years of shipping production systems for clients (image-generation pipelines, C++ plugins and retrieval systems) with 9+/10 client feedback and a promotion to Senior. Outside work I build apps and tools under Artiko Studio.
+Senior full-stack developer working across backend, Android and applied AI. Four-plus years of shipping production systems for clients (image-generation pipelines, C++ plugins and retrieval systems) with 9+/10 client feedback and a promotion to Senior. Outside work I build Android apps and self-hosted tools.
 
 ## Stack
 
@@ -16,7 +16,9 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 <a href="https://github.com/Brijendra07/secure-python-api-integration"><img src="assets/work3.svg" alt="Secure Python API Integration" width="100%"/></a>
 
-<a href="#selected-work"><img src="assets/work4.svg" alt="Car Damage Detection" width="100%"/></a>
+<a href="#selected-work"><img src="assets/work4.svg" alt="Android apps" width="100%"/></a>
+
+<a href="#selected-work"><img src="assets/work5.svg" alt="Car Damage Detection" width="100%"/></a>
 
 ## Certifications
 
