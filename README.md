@@ -20,7 +20,7 @@ Senior software developer working where backend engineering meets applied AI. Fo
 
 ## Experience
 
-**Senior Software Developer**, Ncircle Tech, Pune &nbsp;<sub>Mar 2022 – present</sub>
+**Senior Software Developer**, Ncircle Tech, Pune &nbsp;<sub>Mar 2022 – present</sub><br>
 Backend, GenAI and C++ plugin work with ownership of design, implementation and delivery.
 
 **Machine Learning Intern**, Celebal Technologies, Jaipur &nbsp;<sub>Aug – Sep 2020</sub>
