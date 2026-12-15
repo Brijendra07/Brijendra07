@@ -20,6 +20,22 @@ Senior full-stack developer working across backend, Android and applied AI. Four
 
 <a href="#selected-work"><img src="assets/work5.svg" alt="Car Damage Detection" width="100%"/></a>
 
+## Apps
+
+Personal Android apps in Kotlin and Jetpack Compose. The screens show demo data.
+
+**ServerPulse** · monitors a home server: load, containers, logs and restarts, power cuts, backups and alerts.
+
+<img src="assets/apps/serverpulse.png" alt="ServerPulse screens" width="100%"/>
+
+**Daybook** · to-dos, expenses, shopping lists and notes, offline-first with sync to a self-hosted server.
+
+<img src="assets/apps/daybook.png" alt="Daybook screens" width="100%"/>
+
+**Projector Remote** · remote, touchpad and keyboard for an Android TV projector, with playback from the phone.
+
+<img src="assets/apps/projector-remote.png" alt="Projector Remote screens" width="100%"/>
+
 ## Certifications
 
 <p align="center"><a href="https://academy.claude.com/verify/db401f7765ca91433faca44524291c53"><img src="assets/cert1.svg" alt="Claude Code in Action, Claude Academy" width="49%"/></a> <a href="https://academy.claude.com/verify/fa911e8e7f90de56fbe55f6d3ec5d0f7"><img src="assets/cert2.svg" alt="Introduction to Model Context Protocol, Claude Academy" width="49%"/></a></p>
